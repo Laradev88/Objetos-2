@@ -1,5 +1,10 @@
-bin/
+# Archivos compilados de Maven
+target/
+
+# Archivos de Eclipse
 .settings/
-.classpath
-.project
-*.class
+.metadata/
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
